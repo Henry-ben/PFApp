@@ -1,0 +1,59 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#164e4b"/>
+      <stop offset="1" stop-color="#102b30"/>
+    </linearGradient>
+    <linearGradient id="wallet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48c7b5"/>
+      <stop offset="1" stop-color="#167c79"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe18a"/>
+      <stop offset="1" stop-color="#e99b24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- Growth bars -->
+  <g fill="url(#gold)">
+    <rect x="20" y="78" width="10" height="22" rx="3"/>
+    <rect x="35" y="65" width="10" height="35" rx="3"/>
+    <rect x="50" y="49" width="10" height="51" rx="3"/>
+  </g>
+
+  <!-- Growth arrow -->
+  <path d="M23 59 L43 43 L57 47 L79 25"
+        fill="none" stroke="#ffd66b" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 25 H79 V39"
+        fill="none" stroke="#ffd66b" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wallet -->
+  <rect x="24" y="57" width="82" height="52" rx="12"
+        fill="url(#wallet)" stroke="#a4eee0" stroke-width="2.5"/>
+
+  <path d="M24 70 Q24 62 34 62 H106"
+        fill="none" stroke="#d0fff3" stroke-width="2"/>
+
+  <!-- Wallet flap -->
+  <path d="M75 72 H108 V94 H75 Q66 94 66 83 Q66 72 75 72Z"
+        fill="#176d69" stroke="#b2eee0" stroke-width="2"/>
+
+  <circle cx="91" cy="83" r="4" fill="url(#gold)"/>
+
+  <!-- P mark -->
+  <path d="M40 96 V73 H51 Q62 73 62 83 Q62 92 51 92 H40"
+        fill="none" stroke="#fff4d7" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Naira coin -->
+  <circle cx="102" cy="37" r="13" fill="url(#gold)"/>
+  <circle cx="102" cy="37" r="9.5" fill="none"
+          stroke="#fff0b9" stroke-width="1.5"/>
+  <text x="102" y="42" text-anchor="middle"
+        font-size="15" font-weight="bold" fill="#76501b">₦</text>
+</svg>
